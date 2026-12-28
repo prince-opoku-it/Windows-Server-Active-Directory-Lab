@@ -37,7 +37,7 @@ Active Directory DS, DNS, Group Policy, user and group management, NTFS vs Share
 
 ## Screenshots
 
-![VirtualBox Lab](Screenshots/01-VirtualBox-Lab.png)
+![VirtualBox-Lab](Screenshots/01-VirtualBox-Lab.png)
 ![Active Directory Users and Computers](Screenshots/02-AD-Users-and-Computers.png)
 ![Group Policy](Screenshots/03-Group-Policy.png)
 ![Shared Folder Permissions](Screenshots/04-Shared-Folder-Permissions.png)
